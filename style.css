@@ -7,3 +7,26 @@ body{
     padding: 10px;
     background-color: rgb(192, 201, 208);
 }
+nav{
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    list-style:none ;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px  ;
+    border-radius: 10px;
+}
+
+ul a {
+    text-decoration: none;
+    color:  white
+}
