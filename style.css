@@ -3,9 +3,31 @@
     padding: 0;
     box-sizing: border-box;
 }
-body{
+.content {
+    display: flex;
+    justify-content: center;
     padding: 10px;
     background-color: rgb(192, 201, 208);
+    color: blue;
+    gap: 10px;
+}
+.card{
+ width: 24%;
+ height: 450px;
+ border: 1px solid black;
+}
+.card img{
+    width: 100%;
+
+}
+p{
+    margin-bottom: 30px;
+}
+.card a{
+    text-decoration: none;
+    background-color: aliceblue;
+    padding: 10px 30px;
+   
 }
 nav{
     background-color: azure;
